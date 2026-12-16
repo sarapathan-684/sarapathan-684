@@ -31,7 +31,7 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| [SurakshaAR](https://github.com/sarapathan-684/SurakshaAR) | 🚧 In progress | |
+| [SurakshaAR](https://github.com/sarapathan-684/SurakshaAR) | 🚧 In progress || [Home Electricity Tracker](https://github.com/sarapathan-684/home-electricity-tracker) | Tracks household electricity use and estimates the monthly bill | `Java` | 
 | [Digital Clock](https://github.com/sarapathan-684/Digital-clock) | A digital clock showing the live time, built as my second-year mini project | `Java` |
 
 ### 📊 GitHub stats
